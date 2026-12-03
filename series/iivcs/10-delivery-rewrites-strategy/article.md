@@ -5,7 +5,7 @@ series: iivcs
 number: 10
 status: published
 published: 2026-12-02
-medium_url: ~
+medium_url: https://medium.com/@xambrose/how-delivery-should-rewrite-strategy-8da33569e20e
 canonical: ~
 ---
 

@@ -2,8 +2,8 @@
 article: article.md
 platform: linkedin
 status: published
-published: ~
-url: ~
+published: 2026-12-02
+url: https://www.linkedin.com/feed/update/urn:li:activity:7534087723473600513/
 ---
 
 # LinkedIn post: How Delivery Should Rewrite Strategy
@@ -35,9 +35,9 @@ A signal can change a strategy at three depths: within the choices, as a new bel
 
 The article includes a template for the brief a team sends up: which written hypothesis the signal bears on, what it saw, what it already did, and what it's asking the forum to decide.
 
-Full article, How Delivery Should Rewrite Strategy: [link]
+Full article, How Delivery Should Rewrite Strategy: https://lnkd.in/gt7EUh9Q
 
-The frameworks behind this series: https://github.com/Insheights/in-frameworks
+The frameworks behind this series: https://lnkd.in/gBsqbmA5
 
 When your strategy last changed, could you point to the signal that changed it, and to the meeting where someone decided it should?
 
