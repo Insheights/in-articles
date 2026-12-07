@@ -22,3 +22,4 @@ Articles are numbered in the order they are published.
 8. [Adoption, Engagement, Retention: The Behaviors That Show Value Before Results Do](08-behaviors-that-show-value/article.md)
 9. [Let Customer Behavior Write Your Next Hypothesis](09-customer-behavior-next-hypothesis/article.md)
 10. [How Delivery Should Rewrite Strategy](10-delivery-rewrites-strategy/article.md)
+11. [A Revised Strategy Is Still a Hypothesis. Act Like It.](11-revised-strategy-hypothesis/article.md)
