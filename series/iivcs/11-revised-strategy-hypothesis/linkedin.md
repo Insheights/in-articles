@@ -2,8 +2,8 @@
 article: article.md
 platform: linkedin
 status: published
-published: ~
-url: ~
+published: 2026-12-07
+url: https://www.linkedin.com/feed/update/urn:li:activity:7535783293204549633/
 ---
 
 # LinkedIn post: A Revised Strategy Is Still a Hypothesis. Act Like It.
@@ -31,9 +31,9 @@ A test that size can reject the bet, not prove it. That's the point.
 
 The article includes a template for the options sheet a reset writes for each option it weighs, and the series' strategy-to-execution picture redrawn with the customer's journey on top.
 
-Full article, A Revised Strategy Is Still a Hypothesis. Act Like It.: [link]
+Full article, A Revised Strategy Is Still a Hypothesis. Act Like It.: https://lnkd.in/gPt-K2hZ
 
-The frameworks behind this series: [link]
+The frameworks behind this series: https://lnkd.in/gBsqbmA5
 
 When your strategy was last revised, what did it rule out, and could you say what would bring it back?
 
