@@ -13,7 +13,7 @@ This repository is the source of each article — its text, its images, and wher
 
 ## IIVCS Series
 
-How value flows from strategy to customer, and where it leaks on the way, told through the IIVCS, whose frameworks are open at [Insheights/in-frameworks](https://github.com/Insheights/in-frameworks). The series groups its articles into parts in its [index](series/iivcs/README.md).
+How value flows from strategy to customer, and where it leaks on the way, told through the IIVCS, whose frameworks are open at [Insheights/in-frameworks](https://github.com/Insheights/in-frameworks). The series groups its articles into sections in its [index](series/iivcs/README.md).
 
 | No. | Article | Published |
 |---|---|---|
