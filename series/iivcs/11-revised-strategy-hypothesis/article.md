@@ -5,7 +5,7 @@ series: iivcs
 number: 11
 status: published
 published: 2026-12-07
-medium_url: ~
+medium_url: https://medium.com/@xambrose/a-revised-strategy-is-still-a-hypothesis-act-like-it-ea12b61385ab
 canonical: ~
 ---
 
