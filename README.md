@@ -27,6 +27,7 @@ How value flows from strategy to customer, and where it leaks on the way, told t
 | 8 | [Adoption, Engagement, Retention: The Behaviors That Show Value Before Results Do](series/iivcs/08-behaviors-that-show-value/article.md) | 2026-11-24 |
 | 9 | [Let Customer Behavior Write Your Next Hypothesis](series/iivcs/09-customer-behavior-next-hypothesis/article.md) | 2026-11-27 |
 | 10 | [How Delivery Should Rewrite Strategy](series/iivcs/10-delivery-rewrites-strategy/article.md) | 2026-12-02 |
+| 11 | [A Revised Strategy Is Still a Hypothesis. Act Like It.](series/iivcs/11-revised-strategy-hypothesis/article.md) | 2026-12-07 |
 
 ---
 
