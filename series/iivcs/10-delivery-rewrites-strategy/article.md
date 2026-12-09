@@ -79,7 +79,7 @@ The forum didn’t decide it, and that was right. In this article’s reading, a
 
 → **Within the choices.** Persist, retune, re-resource or stop. A priority’s target, value stream or funding can change, and so can its how-to-win within the same choice, but where the company plays stays as chosen. The forum decides these at every meeting.
 
-→ **A new belief under a priority.** A strategic hypothesis added to the Priority Register, with its test, as #3 got. The forum logs it, as it logs any new hypothesis, with the reason and a read date.
+→ **A new belief under a priority.** A strategic hypothesis added to the Priority Register, with its test, as #3 got. The forum logs it, as [Step 6](https://github.com/Insheights/in-frameworks/blob/master/guides/osm-practitioners-guide.md#step-6--activate-the-strategic-feedback-loop) provides, with the signal behind it and a read date.
 
 → **The choices themselves.** Where to play, how to win, what to decline. These are revisited at the strategic reset, which re-runs the diagnosis, the choices and the register at the strategy or budget cycle. OSM names one thing that brings that forward: the rejection of a core hypothesis behind the strategy itself, which reopens the choices out of cycle.
 
